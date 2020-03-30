@@ -7,3 +7,7 @@
 * [Разложение озона на серебряных катализаторах нанесенного типа](https://cyberleninka.ru/article/n/razlozhenie-ozona-na-serebryanyh-katalizatorah-nanesennogo-tipa)
 * [Ozone decomposition on the surface of metal oxide catalyst. Part 1](https://cyberleninka.ru/article/n/ozone-decomposition-on-the-surface-of-metal-oxide-catalyst-part-1)
 * [Ozone decomposition on the surface of metal oxide catalyst. Part 2](https://cyberleninka.ru/article/n/ozone-decomposition-on-the-surface-of-metal-oxide-catalyst-part-2)
+* [Шлирен-визуализация дыхания, кашля, и выдыхаемых аэрозолей. Shadowgraph Imaging of Human Exhaled Airflows: An Aid to Aerosol Infection Control] (https://www.youtube.com/watch?v=gElHX1AIIOY)
+* [Coughing and Aerosols: Sequential Schlieren Images of a Cough](https://www.youtube.com/watch?v=acbiyHcsAWI)
+* [Schlieren optical imaging. Plumes of air during exhalation.](https://www.researchgate.net/figure/Schlieren-optical-imaging-Plumes-of-air-during-exhalation-from-healthy-individual_fig6_261745047)
+* [A schlieren optical study of the human cough with and without wearing masks for aerosol infection control](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843945/)
