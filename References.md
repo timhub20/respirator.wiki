@@ -11,5 +11,5 @@
 * [Coughing and Aerosols: Sequential Schlieren Images of a Cough](https://www.youtube.com/watch?v=acbiyHcsAWI)
 * [Schlieren optical imaging. Plumes of air during exhalation.](https://www.researchgate.net/figure/Schlieren-optical-imaging-Plumes-of-air-during-exhalation-from-healthy-individual_fig6_261745047)
 * [A schlieren optical study of the human cough with and without wearing masks for aerosol infection control](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843945/)
-* (Man breathing and coughing, schlieren)[https://www.youtube.com/watch?v=w5lrX-QiM4o]
-* (Silhouette of a man sneezing, Science Source Video SS26886)[https://www.youtube.com/watch?v=cfHPQVDy1TI]
+* [Man breathing and coughing, schlieren](https://www.youtube.com/watch?v=w5lrX-QiM4o)
+* [Silhouette of a man sneezing, Science Source Video SS26886](https://www.youtube.com/watch?v=cfHPQVDy1TI)
